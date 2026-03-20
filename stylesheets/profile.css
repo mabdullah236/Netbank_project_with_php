@@ -1,0 +1,80 @@
+/* body { */
+/* background: #f7f7ff; */
+/* margin-top: 20px; */
+/* } */
+.container {
+    margin-top: 20px;
+}
+
+.container h6,
+.container input,
+.container a,
+.container span,
+.container button,
+.container p {
+    font-size: 16px;
+}
+
+.container h4 {
+    font-size: 24px;
+}
+
+.card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    word-wrap: break-word;
+    background-color: #fff;
+    background-clip: border-box;
+    border: 0 solid transparent;
+    border-radius: 0.25rem;
+    margin-bottom: 2.4rem;
+    /* box-shadow: 0 2px 6px 0 rgb(218 218 253 / 65%), */
+    /* 0 2px 6px 0 rgb(206 206 238 / 54%); */
+    box-shadow: 0px 0px 2px rgb(0 0 0 / 22%),
+        inset 0px 0px 53px rgb(255 255 255 / 53%),
+        inset 0px 0px 12px rgb(0 0 0 / 44%);
+    border-radius: 19px;
+    padding: 15px;
+}
+
+.uploadBtn {
+    margin-bottom: 2px;
+    margin: 2px;
+}
+
+.passCol,
+.phoneCol,
+.cnicCol,
+.emailCol {
+    display: flex;
+}
+
+.passCol a,
+.phoneCol a,
+.emailCol a,
+.cnicCol button {
+    margin-left: 6px;
+}
+
+.popover {
+    font-size: 12px;
+}
+
+.popover-title{
+    font-size: 14px;
+}
+.submitCol {
+    display: flex;
+    flex-direction: column;
+    margin-top: 2.4rem;
+}
+
+.col-lg-8 hr {
+    margin-bottom: 4rem;
+}
+
+.me-2 {
+    margin-right: 0.8rem !important;
+}
